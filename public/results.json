@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-11-24T08:19:30.613Z",
+  "timestamp": "2026-12-02T20:00:06.596Z",
   "source": "local",
   "summary": {
     "totalAngularJSTemplates": 134,
-    "totalReactFiles": 1725,
+    "totalReactFiles": 1723,
     "totalAngularJSLines": 23559
   },
   "byModule": {
@@ -53,7 +53,7 @@
     },
     "react/components": {
       "angularJSFiles": 0,
-      "reactFiles": 367
+      "reactFiles": 366
     },
     "react": {
       "angularJSFiles": 0,
@@ -81,7 +81,7 @@
     },
     "react/sidebar": {
       "angularJSFiles": 1,
-      "reactFiles": 34
+      "reactFiles": 33
     },
     "react/test-utils": {
       "angularJSFiles": 0,
