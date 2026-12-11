@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-09T09:33:56.113Z",
+  "timestamp": "2026-12-11T13:36:44.708Z",
   "source": "local",
   "summary": {
     "totalAngularJSTemplates": 134,
-    "totalReactFiles": 1725,
+    "totalReactFiles": 1727,
     "totalAngularJSLines": 23559
   },
   "byModule": {
@@ -77,7 +77,7 @@
     },
     "react/portainer": {
       "angularJSFiles": 4,
-      "reactFiles": 483
+      "reactFiles": 485
     },
     "react/sidebar": {
       "angularJSFiles": 1,
