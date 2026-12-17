@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-14T12:22:47.090Z",
+  "timestamp": "2026-12-17T04:37:22.750Z",
   "source": "local",
   "summary": {
     "totalAngularJSTemplates": 134,
-    "totalReactFiles": 1727,
+    "totalReactFiles": 1728,
     "totalAngularJSLines": 23576
   },
   "byModule": {
@@ -65,7 +65,7 @@
     },
     "react/docker": {
       "angularJSFiles": 0,
-      "reactFiles": 275
+      "reactFiles": 276
     },
     "react/edge": {
       "angularJSFiles": 0,
